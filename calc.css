@@ -1,0 +1,400 @@
+.main {
+    background-color: #E3E8EB; /*#E5E3E4  #dee2e6 #E3E8EB*/
+    width: 320px;
+    height: 670px;
+    padding-left: 8px;
+    padding-top: 8px;
+    padding-right: 8px;
+}
+
+.head {
+    height: 60px;
+    font-family: Arial, sans-serif;
+    font-weight: 1;
+    font-size: 20px;
+}
+
+.head p {
+    margin-left: 6px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.head1 {
+    display: flex;
+}
+
+.icon {
+    height: 17px;
+    padding-top: 2px;
+}
+
+p {
+    color: #495057; /*#343a40*/
+}
+
+hr {
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+.menu {
+    position: relative;
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.menuIcon {
+    height: 19px;
+}
+
+.menuIcon:hover {
+    background-color: #ccd5db;
+}
+
+.subMenu {
+    display: grid;
+    width: 170px;
+    position: absolute;
+    top: 20px;
+    margin: 0;
+    padding: 3px;
+    background-color: #eef1f3;
+    border-radius: 3px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #c1ccd2; /*#fafbfb*/
+    color: #495057;
+    font-size: 13px;
+    z-index: 1;
+    cursor: default;
+}
+
+.subMenu li {
+    margin-top: 7px;
+    margin-bottom: 7px;
+}
+
+.subMenu div {
+    display: flex;
+    align-items: center;
+    height: 32px;
+    padding-left: 8px;
+}
+
+.subMenu div img {
+    height: 12px;
+}
+
+.subMenu div:hover {
+    background-color: #d8dfe3;
+}
+
+.calculateType {
+    padding-top: 4px;
+    font-size: 13px;
+}
+
+.resultField {
+    background-color: #fafbfb; /*#fafbfb*/
+    height: 50px;
+    padding-right: 3px;
+    margin-bottom: 6px;
+    border-radius: 3px;
+    border-style: inset;
+    border-width: 1px;
+    border-color: #fafbfb;
+    color: #495057;
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 28px;
+    text-align: end;
+    line-height: 50px;
+}
+
+.resultValue {
+    color: #dc3545;
+}
+
+.resultChain {
+    background-color: #fafbfb; /*#fafbfb*/
+    height: 100px;
+    padding: 4px 3px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+    border-radius: 3px;
+    border-style: inset;
+    border-width: 1px;
+    border-color: #fafbfb;
+    color: #e9ecef;
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 14px;
+    text-align: end;
+    overflow: auto;
+}
+
+.resultChainText {
+    color: #495057;
+}
+
+.input-container {
+    display: grid;
+    grid-auto-rows: 30px;
+    grid-template-columns: 3fr 0.22fr 0.7fr;
+    gap: 4px;
+    row-gap: 6px;
+}
+
+.input {
+    background-color: #fafbfb;
+    color: #343a40;
+    padding-right: 3px;
+    border-style: inset;
+    border-radius: 3px;
+    border-width: 1px;
+    border-color: #fafbfb;
+    font-size: large;
+    text-align: end;
+}
+
+.accRadio {
+    color: #343a40;
+    display: flex;
+    align-items: center;
+    height: 35px;
+    margin: auto;
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 13px;
+}
+
+.accLabel {
+    margin-left: 8px;
+}
+
+.customAccLabel {
+    margin-left: 8px;
+    margin-right: 4px;
+}
+
+.backBtn {
+    background-color: #BACBDB; /*#BACBDB #DDBEAA*/
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #BACBDB;
+}
+
+.lockInput {
+    background-color: #E3E8EB; /*#BACBDB #DDBEAA*/
+    border-radius: 4px;
+    border: none;
+}
+
+.button-container {
+    display: grid;
+    grid-auto-rows: 40px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.numberBtn {
+    background-color: #BBC6C8; /*hsl(189, 11%, 76%) = #BBC6C8*/
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #BBC6C8; /*#f8f9fa*/
+    font-size: large;
+}
+
+.numberBtn:hover {
+    background-color: #b0bdbf;
+}
+
+.arithmeticBtn {
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #f8f9fa;
+    font-size: large;
+}
+
+.arithmeticBtn:hover {
+    background-color: #eef1f3;
+}
+
+.canselBtn {
+    background-color: #DDBEAA; /*#DDBEAA*/
+    color: black;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #DDBEAA;
+    font-size: large;
+}
+
+.canselBtn:hover {
+    background-color: #d7b39c;
+}
+
+.otherBtn {
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #f8f9fa;
+}
+
+.otherBtn:hover {
+    background-color: #eef1f3;
+}
+
+.calculate {
+    background-color: #5BA199;
+    color: white;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #5BA199;
+    font-size: large;
+}
+
+.calculate:hover {
+    background-color: #73b0a9;
+}
+
+.resultHistoryControl {
+    display: flex;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+/*Калькулятор валют*/
+
+
+.button-container-currency {
+    display: grid;
+    grid-auto-rows: 40px;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.emptyBtn {
+    background-color: #E3E8EB;
+    border: none;
+}
+
+.inputCurr {
+    box-sizing: border-box;
+    height: 40px;
+    width: 100%;
+    background-color: #fafbfb;
+    color: #343a40;
+    padding-right: 3px;
+    border-style: inset;
+    border-radius: 3px;
+    border-width: 1px;
+    border-color: #fafbfb;
+    font-size: large;
+    text-align: end;
+}
+
+.inputCurrency p {
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 15px;
+}
+
+.selectCurr {
+    position: relative;
+    display: flex;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#selectCurrSell:hover {
+    cursor: pointer;
+}
+
+#selectCurrSell p:hover {
+    cursor: pointer;
+    color: #212529;
+}
+
+#selectCurrBuy:hover {
+    cursor: pointer;
+}
+
+#selectCurrBuy p:hover {
+    color: #212529;
+}
+
+.selectCurr p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/*.inputCurrency img {*/
+/*    height: 14px;*/
+/*    margin-left: 6px;*/
+/*    padding-top: 2px;*/
+/*}*/
+
+.updateCurr {
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    border-width: 1px;
+    border-color: #f8f9fa;
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 13px;
+}
+
+.exchangeInfo p {
+    display: grid;
+    margin-bottom: 12px;
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 8px;
+}
+
+.exchangeInfo p {
+    margin-bottom: 4px;
+}
+
+.currencyList {
+    display: grid;
+    position: absolute;
+    top: 20px;
+    width: 170px;
+    padding: 3px;
+    background-color: #eef1f3;
+    border-radius: 3px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #c1ccd2;
+    z-index: 1;
+}
+
+.currencyList p {
+    font-family: "Helvetica Neue", "Arial", sans-serif;
+    font-size: 13px;
+    height: 28px;
+    padding-left: 6px;
+    line-height: 28px;
+    cursor: default;
+}
+
+.currencyList p:hover {
+    background-color: #d8dfe3;
+}
+
+.iconDownList {
+    height: 14px;
+    margin-left: 6px;
+    padding-top: 2px;
+}
+
+.insertCurrency {
+    position: relative;
+    top: 4px;
+    left: 160px;
+    height: 20px;
+}
+
+.insertCurrency:hover {
+    background-color: #ccd5db;
+}

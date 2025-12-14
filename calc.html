@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <script type="module" src="currency.js" defer></script>
+    <script type="module" src="calc.js" defer></script>
+    <link rel="stylesheet" type="text/css" href="calc.css">
+</head>
+<body>
+<div class="main" id="mainDiv">
+    <div class="head">
+        <div class="head1">
+            <img class="icon" src="./img/png-klev-club-rb7h-p-ikonka-kalkulyator-png-20.png" alt="">
+            <p>Калькулятор</p>
+        </div>
+        <hr>
+        <nav class="menu" id="menu">
+            <img class="menuIcon" src="./img/free-icon-menu-2791742.png" id="menuIcon">
+            <div class="subMenu" id="subMenu" style="display: none">
+                <div id="calculatorMenuItem">
+                    <img src="./img/free-icon-font-calculator-15399600.png">
+                    <p>Обычный</p>
+                </div>
+                <div id="currencyMenuItem">
+                    <img src="./img/free-icon-font-coins-7928137.png">
+                    <p>Валюта</p>
+                </div>
+            </div>
+            <p class="calculateType" id="calculateType">Обычный</p>
+        </nav>
+    </div>
+    <div id="calculator" style="display: block">
+        <div class="resultField">
+            <p id="result">0</p>
+        </div>
+        <div class="input-container">
+            <input class="input" id="input1" maxlength="21" value="">
+            <button type="button" class="lockInput" id="lockInput1">&#128275;</button>
+            <button type="button" class="backBtn" id="backInput1"><</button>
+            <input class="input" id="input2" maxlength="21" value="">
+            <button type="button" class="lockInput" id="lockInput2">&#128275;</button>
+            <button type="button" class="backBtn" id="backInput2"><</button>
+        </div>
+        <div class="accRadio">
+            <label for="acc01">0.0</label>
+            <input type="radio" class="acc01" id="acc01" name="resultAcc">
+            <label for="acc02" class="accLabel">0.00</label>
+            <input type="radio" id="acc02" name="resultAcc">
+            <label for="acc03" class="accLabel">0.000</label>
+            <input type="radio" id="acc03" name="resultAcc">
+            <label for="accMax" class="accLabel">Макс</label>
+            <input type="radio" id="accMax" name="resultAcc" checked>
+            <label for="customAcc" class="customAccLabel">Уст</label>
+            <input id="customAcc" size="1" name="resultAcc" maxlength="2" pattern="\d+" title="Только целые числа">
+        </div>
+        <div class="accRadio">
+            <label for="mode1">Режим 1</label>
+            <input type="radio" class="acc01" id="mode1" name="mode" checked>
+            <label for="mode2">Режим 2</label>
+            <input type="radio" class="acc01" id="mode2" name="mode">
+        </div>
+        <div class="button-container">
+            <button type="button" class="otherBtn" id="percent">%</button>
+            <button type="button" class="otherBtn" id="xSupN">x<sup>n</sup></button>
+            <button type="button" class="otherBtn" id="nRoot"><sup>n</sup>&#8730;x</button>
+            <button type="button" class="canselBtn" id="cansel">c</button>
+
+            <button type="button" class="otherBtn" id="1onX">1/x</button>
+            <button type="button" class="otherBtn" id="xSquared">x<sup>2</sup></button>
+            <button type="button" class="otherBtn" id="squareRoot">&#8730;x</button>
+            <button type="button" class="arithmeticBtn" id="division"><kbd>&#247;</kbd></button>
+
+            <button type="button" class="numberBtn" id="seven">7</button>
+            <button type="button" class="numberBtn" id="eight">8</button>
+            <button type="button" class="numberBtn" id="nine">9</button>
+            <button type="button" class="arithmeticBtn" id="multiplication">&#10799;</button>
+
+            <button type="button" class="numberBtn" id="four">4</button>
+            <button type="button" class="numberBtn" id="five">5</button>
+            <button type="button" class="numberBtn" id="six">6</button>
+            <button type="button" class="arithmeticBtn" id="minus">-</button>
+
+            <button type="button" class="numberBtn" id="one">1</button>
+            <button type="button" class="numberBtn" id="two">2</button>
+            <button type="button" class="numberBtn" id="three">3</button>
+            <button type="button" class="arithmeticBtn" id="plus">+</button>
+
+            <button type="button" class="arithmeticBtn" id="invert">+/-</button>
+            <button type="button" class="numberBtn" id="zero">0</button>
+            <button type="button" class="arithmeticBtn" id="dot">,</button>
+            <button type="button" class="calculate" id="calculate">=</button>
+        </div>
+    </div>
+    <div id="currencyCalculator" style="display: none">
+        <div class="inputCurrency">
+            <input class="inputCurr" id="inputCurr1">
+            <div class="selectCurr">
+                <div class="selectCurr" id="selectCurrSell">
+                    <p>Валюта продажи</p>
+                    <img class="iconDownList" src="./img/free-icon-down-3426514.png">
+                </div>
+                <img class="insertCurrency" id="insertCurrency" src="./img/free-icon-orientation-6469467.png">
+                <div class="currencyList" id="currencySell" style="display: none">
+                    <p>UAH, гривна</p>
+                    <p>USD, доллар США</p>
+                    <p>EUR, евро</p>
+                </div>
+            </div>
+            <input class="inputCurr" id="inputCurr2">
+            <div class="selectCurr">
+                <div class="selectCurr" id="selectCurrBuy">
+                    <p>Валюта покупки</p>
+                    <img class="iconDownList" src="./img/free-icon-down-3426514.png">
+                </div>
+                <div class="currencyList" id="currencyBuy" style="display: none">
+                    <p>UAH, гривна</p>
+                    <p>USD, доллар США</p>
+                    <p>EUR, евро</p>
+                </div>
+            </div>
+            <div class="exchangeInfo">
+                <p id="exchangeRate">Курс</p>
+                <p id="updateDate">Обновлено</p>
+            </div>
+        </div>
+        <div class="button-container-currency">
+            <button type="button" class="updateCurr">Обновить курсы</button>
+            <button type="button" class="canselBtn" id="canselCurr">c</button>
+            <button type="button" class="backBtn" id="backInputCurr"><</button>
+
+            <button type="button" class="numberBtn" id="sevenCurr">7</button>
+            <button type="button" class="numberBtn" id="eightCurr">8</button>
+            <button type="button" class="numberBtn" id="nineCurr">9</button>
+
+            <button type="button" class="numberBtn" id="fourCurr">4</button>
+            <button type="button" class="numberBtn" id="fiveCurr">5</button>
+            <button type="button" class="numberBtn" id="sixCurr">6</button>
+
+            <button type="button" class="numberBtn" id="oneCurr">1</button>
+            <button type="button" class="numberBtn" id="twoCurr">2</button>
+            <button type="button" class="numberBtn" id="threeCurr">3</button>
+
+            <button type="button" class="emptyBtn" disabled></button>
+            <button type="button" class="numberBtn" id="zeroCurr">0</button>
+            <button type="button" class="arithmeticBtn" id="dotCurr">,</button>
+        </div>
+    </div>
+    <div class="resultChain" id="resultChainDiv">
+        <p class="resultChainText" id="resultChain"></p>
+    </div>
+    <div class="resultHistoryControl">
+        <input type="file" style="display: none" id="openFile">
+        <button type="button" class="otherBtn" id="loadHistory">Открыть</button>
+        <button type="button" class="otherBtn" id="saveHistory">Сохранить</button>
+        <button type="button" class="otherBtn" id="cleanHistory">Очистить</button>
+    </div>
+</div>
+</body>
+</html>
